@@ -1,8 +1,8 @@
-# Cumulus: one sky-blue surface everywhere; selected rows are a solid brighter sky.
+# Cumulus: one shaded sky-blue surface everywhere; selected rows are a solid brighter sky.
 # Poppy orange marks what needs you: bar alerts and the notification countdown.
 
 [bar]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.98
 text = "#eee2cc"
 active = "#fba35e"
@@ -11,8 +11,8 @@ size-horizontal = 26
 size-vertical = 28
 
 [hyprland]
-active-border = "#6ba7d8"
-active-border-foreground = "#6ba7d8"
+active-border = "#a9c3d8"
+active-border-foreground = "#a9c3d8"
 
 [controls]
 normal-color = "#eee2cc"
@@ -46,7 +46,7 @@ scale-with-font = true
 base-size = 12
 
 [popups]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.95
 text = "#eee2cc"
 border = "hyprland.active-border"
@@ -54,14 +54,14 @@ border-alpha = 1.0
 border-width = 1
 
 [tooltip]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.95
 text = "#eee2cc"
 border = "hyprland.active-border-foreground"
 border-alpha = 1.0
 
 [notifications]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.95
 text = "#eee2cc"
 border = "hyprland.active-border"
@@ -70,47 +70,47 @@ border-width = 1
 countdown = "#fba35e"
 
 [launcher]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.95
 text = "#eee2cc"
 border = "hyprland.active-border-foreground"
 border-alpha = 1.0
-scrim = "#0f2d42"
+scrim = "#1c2f3e"
 scrim-alpha = 0.35
-selected-background = "#1a6492"
+selected-background = "#356488"
 selected-background-alpha = 1.0
 selected-text = "#eee2cc"
 selected-border = "#77baf3"
 selected-border-alpha = 0.5
 
 [menu]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.95
 text = "#eee2cc"
 border = "hyprland.active-border-foreground"
 border-alpha = 1.0
-scrim = "#0f2d42"
+scrim = "#1c2f3e"
 scrim-alpha = 0.35
-selected-background = "#1a6492"
+selected-background = "#356488"
 selected-background-alpha = 1.0
 selected-text = "#eee2cc"
 selected-border = "#77baf3"
 selected-border-alpha = 0.5
 
 [polkit]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.95
 text = "#eee2cc"
 text-error = "#ff8e7c"
 border = "hyprland.active-border"
 border-error = "#ff8e7c"
 border-alpha = 1.0
-scrim = "#0f2d42"
+scrim = "#1c2f3e"
 scrim-alpha = 0.5
 accent = "#77baf3"
 
 [lock]
-background = "#193e58"
+background = "#243e51"
 background-alpha = 0.95
 text = "#eee2cc"
 placeholder = "#c9c2b6"
@@ -123,7 +123,7 @@ selection = "#77baf3"
 selection-alpha = 0.45
 
 [image-picker]
-scrim = "#0f2d42"
+scrim = "#1c2f3e"
 scrim-alpha = 0.5
 text = "#eee2cc"
 selected-border = "#77baf3"

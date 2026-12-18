@@ -30,8 +30,6 @@ omarchy theme remove cumulus
 
 - Windows, menus and notifications in the painting's sky blue, with cloud cream text and a pale sky accent.
 - Terminal colors taken from the wallpapers: sky, cloud, meadow green and poppy orange.
-- Blue Yaru folder icons.
-- A boot screen in the theme's colors: pick it in the Omarchy menu under Style → Unlock.
 - Application configs derive from `colors.toml` through Omarchy templates.
 
 ## Wallpapers
@@ -76,4 +74,4 @@ Each wallpaper has a short boot intro that ends on the wallpaper. They play on O
 
 ## License
 
-[MIT](LICENSE) · [Omarchy artwork attribution](THIRD_PARTY_NOTICES.md)
+[MIT](LICENSE)
